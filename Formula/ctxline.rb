@@ -1,8 +1,8 @@
 class Ctxline < Formula
   desc "Claude Code status line for context and usage limits"
   homepage "https://github.com/ericwafula/ctxline"
-  url "https://github.com/ericwafula/ctxline/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "fa931778103b6f32cf5de9bf63effa2d19247b8e83badea1103eb9cb24fca349"
+  url "https://github.com/ericwafula/ctxline/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "62dc14fb4b0bcc02b7f7c6542efdd67dd6875497e720fb2e41906098d9dc1bdb"
   license "MIT"
 
   uses_from_macos "python"
